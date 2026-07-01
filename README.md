@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/Abhinav-1177/DSA-journey/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Abhinav-1177/DSA-journey/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/Abhinav-1177/DSA-journey/tree/master/0258-add-digits) |
 ## Dynamic Programming
 |  |
@@ -34,10 +35,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0001-two-sum) |
+| [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [1470-shuffle-the-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0001-two-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
