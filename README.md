@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Abhinav-1177/DSA-journey/tree/master/0070-climbing-stairs) |
+| [0198-house-robber](https://github.com/Abhinav-1177/DSA-journey/tree/master/0198-house-robber) |
 ## Memoization
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0001-two-sum) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/Abhinav-1177/DSA-journey/tree/master/0198-house-robber) |
 | [1470-shuffle-the-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/1929-concatenation-of-array) |
 ## Hash Table
