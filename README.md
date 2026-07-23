@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0001-two-sum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -111,4 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Abhinav-1177/DSA-journey/tree/master/0802-find-eventual-safe-states) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Abhinav-1177/DSA-journey/tree/master/2360-longest-cycle-in-a-graph) |
+## String
+|  |
+| ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
 <!---LeetCode Topics End-->
