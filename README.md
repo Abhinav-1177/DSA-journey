@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0001-two-sum) |
 | [0063-unique-paths-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0064-minimum-path-sum) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0120-triangle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0120-triangle) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Abhinav-1177/DSA-journey/tree/master/0198-house-robber) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0283-move-zeroes) |
 ## Depth-First Search
