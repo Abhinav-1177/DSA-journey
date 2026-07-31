@@ -23,18 +23,17 @@ class Solution {
                     temp.next=list2;
                     list2=list2.next;
                 }
-                temp=temp.next;
             }
             else if(list1!=null){
                 temp.next=list1;
                 list1=list1.next;
-                temp=temp.next;
             }
             else{
                 temp.next=list2;
                 list2=list2.next;
-                temp=temp.next;
             }
+            
+            temp=temp.next;
             
         }
         return res.next;
