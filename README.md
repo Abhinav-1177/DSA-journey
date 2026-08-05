@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-1177/DSA-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Abhinav-1177/DSA-journey/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Abhinav-1177/DSA-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0904-fruit-into-baskets) |
 ## Two Pointers
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Abhinav-1177/DSA-journey/tree/master/0143-reorder-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Abhinav-1177/DSA-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/Abhinav-1177/DSA-journey/tree/master/0876-middle-of-the-linked-list) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Abhinav-1177/DSA-journey/tree/master/0143-reorder-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Abhinav-1177/DSA-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Abhinav-1177/DSA-journey/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/Abhinav-1177/DSA-journey/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Abhinav-1177/DSA-journey/tree/master/0876-middle-of-the-linked-list) |
