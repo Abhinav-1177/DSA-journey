@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Abhinav-1177/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0120-triangle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0120-triangle) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Abhinav-1177/DSA-journey/tree/master/0198-house-robber) |
 | [0283-move-zeroes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0283-move-zeroes) |
@@ -233,5 +234,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Abhinav-1177/DSA-journey/tree/master/0035-search-insert-position) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/Abhinav-1177/DSA-journey/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
