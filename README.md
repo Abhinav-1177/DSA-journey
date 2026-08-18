@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/Abhinav-1177/DSA-journey/tree/master/0035-search-insert-position) |
 | [0063-unique-paths-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0064-minimum-path-sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -231,5 +232,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Abhinav-1177/DSA-journey/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/Abhinav-1177/DSA-journey/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
