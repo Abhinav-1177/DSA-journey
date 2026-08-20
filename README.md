@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Abhinav-1177/DSA-journey/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0904-fruit-into-baskets) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhinav-1177/DSA-journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1470-shuffle-the-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/Abhinav-1177/DSA-journey/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abhinav-1177/DSA-journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Ternary Search
 |  |
 | ------- |
