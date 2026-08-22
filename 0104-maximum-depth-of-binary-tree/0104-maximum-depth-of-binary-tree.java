@@ -20,6 +20,6 @@ class Solution {
             int r=maxDepth(root.right);
             return Math.max(l,r)+1;
         }
-        else return 0;
+        return 0;
     }
 }
