@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0226-invert-binary-tree) |
 | [0802-find-eventual-safe-states](https://github.com/Abhinav-1177/DSA-journey/tree/master/0802-find-eventual-safe-states) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Abhinav-1177/DSA-journey/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Abhinav-1177/DSA-journey/tree/master/1971-find-if-path-exists-in-graph) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Abhinav-1177/DSA-journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0226-invert-binary-tree) |
 | [0802-find-eventual-safe-states](https://github.com/Abhinav-1177/DSA-journey/tree/master/0802-find-eventual-safe-states) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Abhinav-1177/DSA-journey/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Abhinav-1177/DSA-journey/tree/master/1971-find-if-path-exists-in-graph) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -152,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0112-path-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0226-invert-binary-tree) |
 ## Topological Sort
 |  |
 | ------- |
