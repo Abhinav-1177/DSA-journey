@@ -14,18 +14,11 @@
  * }
  */
 class Solution {
-    // List<Integer> l1=new ArrayList<>();
-    // List<Integer> l2=new ArrayList<>();
-
     public boolean isSameTree(TreeNode p, TreeNode q) {
-        if(p!=null || q!=null){
-            if((q==null && p!=null) || (q!=null && p==null) || q.val!=p.val){
-                return false;
-            }
-            else{
-                return isSameTree(p.left,q.left) && isSameTree(p.right,q.right);
-            }
-        }
-        return true;
+        if(p==null && q==null) return true;
+        if(p==null || q==null) return false;
+
+        // if(p==null || q==null) return p==q;
+        return isSameTree(p.left,q.left) && isSameTree(p.right, q.right) && p.val==q.val;
     }
 }
