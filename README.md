@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Abhinav-1177/DSA-journey/tree/master/0617-merge-two-binary-trees) |
 | [0802-find-eventual-safe-states](https://github.com/Abhinav-1177/DSA-journey/tree/master/0802-find-eventual-safe-states) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Abhinav-1177/DSA-journey/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Abhinav-1177/DSA-journey/tree/master/1971-find-if-path-exists-in-graph) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Abhinav-1177/DSA-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Abhinav-1177/DSA-journey/tree/master/0617-merge-two-binary-trees) |
 | [0802-find-eventual-safe-states](https://github.com/Abhinav-1177/DSA-journey/tree/master/0802-find-eventual-safe-states) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Abhinav-1177/DSA-journey/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Abhinav-1177/DSA-journey/tree/master/1971-find-if-path-exists-in-graph) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Abhinav-1177/DSA-journey/tree/master/0617-merge-two-binary-trees) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Abhinav-1177/DSA-journey/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Tree
 |  |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0572-subtree-of-another-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Abhinav-1177/DSA-journey/tree/master/0617-merge-two-binary-trees) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Abhinav-1177/DSA-journey/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Topological Sort
 |  |
