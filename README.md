@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Abhinav-1177/DSA-journey/tree/master/0035-search-insert-position) |
 | [0063-unique-paths-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Abhinav-1177/DSA-journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Abhinav-1177/DSA-journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0222-count-complete-tree-nodes) |
 ## Binary Lifting
 |  |
@@ -349,5 +351,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0113-path-sum-ii) |
 <!---LeetCode Topics End-->
