@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Abhinav-1177/DSA-journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0120-triangle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0120-triangle) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Abhinav-1177/DSA-journey/tree/master/0198-house-robber) |
 | [0283-move-zeroes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0283-move-zeroes) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-1177/DSA-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Abhinav-1177/DSA-journey/tree/master/0076-minimum-window-substring) |
+| [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Sliding Window
 |  |
@@ -353,4 +355,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0113-path-sum-ii) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
+## Sorting
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
