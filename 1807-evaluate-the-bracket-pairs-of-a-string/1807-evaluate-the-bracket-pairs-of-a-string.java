@@ -4,22 +4,23 @@ class Solution {
         for(List<String> str:knowledge){
             m.put(str.get(0),str.get(1));
         }
-        int j;
-        String ans="";
+
+        StringBuilder sb=new StringBuilder();
         for(int i=0;i<s.length();i++){
-            if(s.charAt(i)=='('){
-                j=i+1;
-                String temp="";
-                while(s.charAt(j)!=')'){
-                    temp+=s.charAt(j);
-                    j++;
+            char ch=s.charAt(i);
+            if(ch=='('){
+                i++;
+                int l=i;
+                while(i<s.length() && s.charAt(i)!=')' ){
+                    i++;
                 }
-                ans+=m.getOrDefault(temp,"?");
-                i=j;
-            }else{
-                ans+=s.charAt(i);
+                String key=s.substring(l,i);
+                sb.append(m.getOrDefault(key,"?"));
+            }
+            else{
+                sb.append(ch);
             }
         }
-        return ans;
+        return sb.toString();
     }
 }
