@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/Abhinav-1177/DSA-journey/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0064-minimum-path-sum) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-1177/DSA-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Abhinav-1177/DSA-journey/tree/master/0076-minimum-window-substring) |
 | [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0022-generate-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Abhinav-1177/DSA-journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Queue
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0113-path-sum-ii) |
 ## Greedy
