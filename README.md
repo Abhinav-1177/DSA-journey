@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Abhinav-1177/DSA-journey/tree/master/0076-minimum-window-substring) |
 | [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0784-letter-case-permutation](https://github.com/Abhinav-1177/DSA-journey/tree/master/0784-letter-case-permutation) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Abhinav-1177/DSA-journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Abhinav-1177/DSA-journey/tree/master/0222-count-complete-tree-nodes) |
+| [0784-letter-case-permutation](https://github.com/Abhinav-1177/DSA-journey/tree/master/0784-letter-case-permutation) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0113-path-sum-ii) |
+| [0784-letter-case-permutation](https://github.com/Abhinav-1177/DSA-journey/tree/master/0784-letter-case-permutation) |
 ## Greedy
 |  |
 | ------- |
