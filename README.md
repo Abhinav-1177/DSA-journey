@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Abhinav-1177/DSA-journey/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/Abhinav-1177/DSA-journey/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Abhinav-1177/DSA-journey/tree/master/0198-house-robber) |
+| [0678-valid-parenthesis-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0678-valid-parenthesis-string) |
 ## Memoization
 |  |
 | ------- |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Abhinav-1177/DSA-journey/tree/master/0076-minimum-window-substring) |
 | [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0678-valid-parenthesis-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0678-valid-parenthesis-string) |
 | [0784-letter-case-permutation](https://github.com/Abhinav-1177/DSA-journey/tree/master/0784-letter-case-permutation) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Abhinav-1177/DSA-journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Abhinav-1177/DSA-journey/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/Abhinav-1177/DSA-journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0503-next-greater-element-ii) |
+| [0678-valid-parenthesis-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/Abhinav-1177/DSA-journey/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Abhinav-1177/DSA-journey/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Abhinav-1177/DSA-journey/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0022-generate-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0678-valid-parenthesis-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Abhinav-1177/DSA-journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Queue
@@ -378,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
+| [0678-valid-parenthesis-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0678-valid-parenthesis-string) |
 ## Sorting
 |  |
 | ------- |
