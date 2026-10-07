@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Abhinav-1177/DSA-journey/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Abhinav-1177/DSA-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Abhinav-1177/DSA-journey/tree/master/0226-invert-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0617-merge-two-binary-trees](https://github.com/Abhinav-1177/DSA-journey/tree/master/0617-merge-two-binary-trees) |
 | [0802-find-eventual-safe-states](https://github.com/Abhinav-1177/DSA-journey/tree/master/0802-find-eventual-safe-states) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Abhinav-1177/DSA-journey/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Abhinav-1177/DSA-journey/tree/master/0076-minimum-window-substring) |
 | [0179-largest-number](https://github.com/Abhinav-1177/DSA-journey/tree/master/0179-largest-number) |
+| [0301-remove-invalid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/0678-valid-parenthesis-string) |
 | [0784-letter-case-permutation](https://github.com/Abhinav-1177/DSA-journey/tree/master/0784-letter-case-permutation) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Abhinav-1177/DSA-journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/Abhinav-1177/DSA-journey/tree/master/0113-path-sum-ii) |
+| [0301-remove-invalid-parentheses](https://github.com/Abhinav-1177/DSA-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0784-letter-case-permutation](https://github.com/Abhinav-1177/DSA-journey/tree/master/0784-letter-case-permutation) |
 ## Greedy
 |  |
