@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Abhinav-1177/DSA-journey/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Abhinav-1177/DSA-journey/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/Abhinav-1177/DSA-journey/tree/master/0258-add-digits) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/Abhinav-1177/DSA-journey/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Abhinav-1177/DSA-journey/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhinav-1177/DSA-journey/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Abhinav-1177/DSA-journey/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/Abhinav-1177/DSA-journey/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Abhinav-1177/DSA-journey/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
 |  |
